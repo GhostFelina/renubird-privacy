@@ -1,25 +1,21 @@
-# Delete a Renubird or Voyamon account
+# Delete Renubird data or an account
 
-Cortexia System · [Privacy policy](README.md)
+Cortexia System · [Renubird privacy policy](README.md)
 
-You can request account and associated data deletion by email without installing the app. Open the link for your app, then send the email to start the request.
+## Records on your device
 
-## Renubird
+In Renubird, open **Profile → Settings → Delete all data** to remove records and reminders from your device. Copies you exported or shared must be removed from their destination separately.
 
-[Email a Renubird deletion request](mailto:kopukfad@gmail.com?subject=Renubird%20account%20deletion)
+## Online data and accounts
 
-If your version offers online accounts and you are signed in, you can also open **Profile → Manage account → Delete account** in the app. Follow the identity checks shown there. To delete records and reminders stored on your device, open **Profile → Settings → Delete all data**. Freezing an account keeps it available for reactivation.
+Renubird 2.2.0 for Android works without creating an account. To request deletion of purchase-related information, support correspondence, or an account created in a version that offers sign-in, [email a Renubird deletion request](mailto:kopukfad@gmail.com?subject=Renubird%20data%20deletion). You can send a request without installing the app.
 
-## Voyamon
-
-[Email a Voyamon deletion request](mailto:kopukfad@gmail.com?subject=Voyamon%20account%20deletion)
-
-Ask for the removal of your online account and any associated cloud profile, transaction, trip and subscription records. Voyamon 1.2.2 can clear local app storage. The email request covers any cloud records that remain.
+If a version offers account sign-in and you are signed in, you can also use **Profile → Manage account → Delete account** and follow the identity checks shown. Freezing an account keeps it available for reactivation.
 
 ## What to include
 
-- Name the app and say whether you want the account and all associated data deleted, or only specific records.
-- Include your account email address and how you signed in. Send the request from that email address when possible.
-- If you want associated purchase data handled as part of the request, mention it. Keep passwords, verification codes, full card details and financial records out of the email.
+- Tell us whether you want all associated data deleted or only specific information.
+- If your request concerns an account, send it from the account email address when possible and tell us how you signed in.
+- Do not send passwords, verification codes, full card details or financial records.
 
-We may ask you to verify that you own the account. Certain records may need to be retained for legal obligations, security or dispute resolution. Account deletion does not cancel a store subscription or a third-party renewal, and it does not issue a refund. Manage those through the provider or your app store.
+We may ask you to verify ownership. Certain records may need to be retained for legal obligations, security or dispute resolution. Deleting an account does not cancel a store subscription, stop a third-party renewal or issue a refund. Manage those through the provider or your app store.
