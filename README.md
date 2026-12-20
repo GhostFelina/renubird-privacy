@@ -2,7 +2,7 @@
 
 Cortexia System · Updated December 21, 2026
 
-[Request deletion of Renubird data](ACCOUNT-DELETION.md)
+[Renubird support](SUPPORT.md) · [Request deletion of Renubird data](ACCOUNT-DELETION.md)
 
 ## Records and reminders
 
