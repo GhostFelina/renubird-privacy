@@ -10,7 +10,7 @@ Cortexia System · [Renubird 隐私政策](README.md)
 
 ## 在线数据和账号
 
-在 Android 版 3.0.1 中，通过应用删除账号也会删除此设备上关联的记录。分开保留的记录、导出的文件和其他设备上的数据需要另行删除。
+在 Android 和 iOS 版 3.0.1 中，通过应用删除账号也会删除此设备上关联的记录。分开保留的记录、导出的文件和其他设备上的数据需要另行删除。使用“通过 Apple 登录”的账号在删除时，Renubird 还会请求 Apple 撤销授权。即使 Apple 未能完成，账号仍会被删除，你也可以在 Apple 账户设置的“通过 Apple 登录”中自行移除 Renubird。
 
 Android 版 Renubird 2.2.0 无须创建账号。要申请删除购买相关信息、支持邮件或通过支持登录的版本创建的账号，请[发送删除申请邮件](mailto:kopukfad@gmail.com?subject=Renubird%20data%20deletion)。无需安装应用即可提出申请。
 
