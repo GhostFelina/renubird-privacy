@@ -10,6 +10,8 @@ In Renubird, open **Profile → Settings → Delete all data** to remove records
 
 ## Online data and accounts
 
+In 3.0.1 for Android, deleting your account in the app also removes the records linked to that account on this device. Separately stored records, exported files and data on other devices must be cleared separately.
+
 Renubird 2.2.0 for Android works without creating an account. To request deletion of purchase-related information, support correspondence, or an account created in a version that offers sign-in, [email a Renubird deletion request](mailto:kopukfad@gmail.com?subject=Renubird%20data%20deletion). You can send a request without installing the app.
 
 If a version offers account sign-in and you are signed in, you can also use **Profile → Manage account → Delete account** and follow the identity checks shown. Freezing an account keeps it available for reactivation.

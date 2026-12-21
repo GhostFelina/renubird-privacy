@@ -16,6 +16,8 @@ When you choose to export or share your records, the resulting file can include 
 
 ## Accounts
 
+In Renubird 3.0.1 for Android, choose **Continue without signing in** to keep using local tracking. If you sign in with email and password, Google or Apple, Firebase Authentication and your chosen provider process your email address and sign-in credentials. Google may also provide a profile photo for display. The account service on Vercel checks your identity and stores your account ID, status and optional display name in Neon PostgreSQL. Your device stores session credentials securely. Signing in does not upload your ledger. You can move existing records to the signed-in account on this device or keep them separate.
+
 Renubird 2.2.0 for Android works without creating an account. In other versions that offer optional accounts, Firebase Authentication and the sign-in provider process sign-in. The account service uses your account identifier and may store your display name in Neon PostgreSQL. Session credentials are stored securely on your device. Signing in does not upload your local ledger.
 
 ## Purchases

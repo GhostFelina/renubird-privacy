@@ -16,6 +16,8 @@ Renubird 在你的设备上保存订阅、账单、试用日期、付款记录�
 
 ## 账号
 
+在 Android 版 Renubird 3.0.1 中，你可以选择**暂不登录，继续使用**，在本机管理记录。使用邮箱和密码、Google 或 Apple 登录时，Firebase Authentication 和所选服务商会处理你的电子邮箱地址和登录凭据。Google 还可能提供个人头像用于显示。Vercel 上的账号服务验证身份，并在 Neon PostgreSQL 中保存账号标识符、状态及可选的显示名称。会话凭据安全地保存在设备上。登录不会上传账本。你可以把本机已有记录移到当前账号，也可以分开保留。
+
 Android 版 Renubird 2.2.0 无须创建账号。在提供可选账号的其他版本中，Firebase Authentication 和登录服务商负责处理登录。账号服务使用你的账号标识符，并可能在 Neon PostgreSQL 中保存你的显示名称。会话凭据安全地保存在设备上。登录不会上传本地账本。
 
 ## 购买
