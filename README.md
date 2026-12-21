@@ -1,5 +1,7 @@
 # Renubird privacy policy
 
+[简体中文](zh-Hans/README.md) · [繁體中文](zh-Hant/README.md) · [한국어](ko/README.md)
+
 Cortexia System · Updated December 21, 2026
 
 [Renubird support](SUPPORT.md) · [Request deletion of Renubird data](ACCOUNT-DELETION.md)

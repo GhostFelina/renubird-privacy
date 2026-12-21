@@ -1,5 +1,7 @@
 # Delete Renubird data or an account
 
+[简体中文](zh-Hans/ACCOUNT-DELETION.md) · [繁體中文](zh-Hant/ACCOUNT-DELETION.md) · [한국어](ko/ACCOUNT-DELETION.md)
+
 Cortexia System · [Renubird privacy policy](README.md)
 
 ## Records on your device

@@ -1,5 +1,7 @@
 # Renubird support
 
+[简体中文](zh-Hans/SUPPORT.md) · [繁體中文](zh-Hant/SUPPORT.md) · [한국어](ko/SUPPORT.md)
+
 Cortexia System
 
 Need help with renewals, reminders, exports, or a Renubird Lifetime purchase? [Email Renubird support](mailto:kopukfad@gmail.com?subject=Renubird%20support).
